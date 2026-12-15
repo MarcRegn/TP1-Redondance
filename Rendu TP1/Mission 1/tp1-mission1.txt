@@ -1,0 +1,13 @@
+Servi par : <strong>n1</strong></p>
+Servi par : <strong>n2</strong></p>
+HTTP/1.1 200 OK
+Server: nginx
+Date: Mon, 14 Dec 2026 12:42:58 GMT
+Content-Type: text/plain
+Content-Length: 3
+Connection: keep-alive
+X-Served-By: n1
+
+QUESTION : Non si on a un client qui est configuré sur N1 il n'est pas protégé par N2
+Car on a rentré l'addresse de publication de N1 et non N2. Donc N2 fonctionne bien 
+mais le client n'est pas redirigé 
