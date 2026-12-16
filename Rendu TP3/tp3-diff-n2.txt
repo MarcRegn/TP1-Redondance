@@ -1,0 +1,45 @@
+--- before
++++ after
+@@ -1,4 +1,4 @@
+-    "mode": "0775",
++    "mode": "0755",
+--- before
++++ after
+@@ -1,4 +1,4 @@
+-    "mode": "0775",
++    "mode": "0755",
+--- before: /var/www/oreade/index.html
++++ after: /home/oreade/.ansible/tmp/ansible-local-23037cc84jhc/tmp_411lmdp/index.html.j2
+@@ -2,3 +2,4 @@
++<p>Deploye par Ansible</p>
+--- before: /etc/nginx/sites-available/oreade
++++ after: /home/oreade/.ansible/tmp/ansible-local-23037cc84jhc/tmp8w674ndk/oreade.conf.j2
+@@ -1,15 +1,17 @@
++# Fichier gere par Ansible - toute modification locale sera ecrasee
+- listen 80 default_server;
+- server_name _;
+- root /var/www/oreade;
+- index index.html;
+- add_header X-Served-By $hostname always;
+- location /health {
+- access_log off;
+- default_type text/plain;
+- return 200 "ok\n";
+- }
+- location /uploads/ {
+- autoindex on;
+- }
++    listen 80 default_server;
++    server_name _;
++    root /var/www/oreade;
++    index index.html;
++    add_header X-Served-By $hostname always;
++    add_header X-App-Version "1.0" always;
++    location /health {
++        access_log off;
++        default_type text/plain;
++        return 200 "ok\n";
++    }
++    location /uploads/ {
++        autoindex on;
++    }
