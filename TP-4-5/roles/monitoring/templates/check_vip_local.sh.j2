@@ -1,0 +1,7 @@
+#!/bin/bash
+
+if /usr/sbin/ip addr show | grep -q '192.168.56.100'; then
+    echo 1
+else
+    echo 0
+fi

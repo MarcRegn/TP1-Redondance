@@ -1,0 +1,20 @@
+Vérification de la communication avec n1
+zabbix_get -s 192.168.56.11 -k agent.ping
+1
+
+Vérification de la communication avec n2
+zabbix_get -s 192.168.56.12 -k agent.ping
+1
+
+Vérification du nom d'hôte de n1
+zabbix_get -s 192.168.56.11 -k system.hostname
+n1
+
+Vérification du nom d'hôte de n2
+zabbix_get -s 192.168.56.12 -k system.hostname
+n2
+
+Vérification de l'idempotence
+Deuxième exécution du playbook Ansible :
+n1 : changed=0, failed=0
+n2 : changed=0, failed=0
